@@ -46,7 +46,7 @@ footer = """
 trim = true
 # postprocessors
 postprocessors = [
-    { pattern = '\$REPO', replace = "https://gitee.com/enjoy-the-stars/template" }, # replace repository URL
+    { pattern = '\$REPO', replace = "https://github.com/shangxingleshi/template" }, # replace repository URL
 ]
 
 [git]
